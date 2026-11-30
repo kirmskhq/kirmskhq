@@ -6,7 +6,7 @@ AI product manager. I take new products from hypothesis to a shipped pilot and m
 
 ## Projects
 
-**[job-role-evaluator](https://github.com/kirmskhq/job-role-evaluator)** · `Next.js` `TypeScript` `Groq LLM` `Vercel` · [Try it live](https://job-role-evaluator.vercel.app)<br>
+**[job-role-evaluator](https://github.com/kirmskhq/job-role-evaluator)** · `Next.js` `TypeScript` `LLM` `Vercel` · [Try it live](https://job-role-evaluator.vercel.app)<br>
 Paste a job ad and get a one-screen read: what the role really is, must-have and nice-to-have requirements, likely gaps, a salary range and questions to ask the employer. Add your CV to see your own gaps. No sign-up needed.
 
 **[ai-agent-launch-platform](https://github.com/kirmskhq/ai-agent-launch-platform)** · `Python` `LangGraph` `FastAPI` `MCP`<br>
