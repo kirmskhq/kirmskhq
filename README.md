@@ -6,6 +6,9 @@ AI product manager. I take new products from hypothesis to a shipped pilot and m
 
 ## Projects
 
+**[job-role-evaluator](https://github.com/kirmskhq/job-role-evaluator)** · `Next.js` `TypeScript` `Groq LLM` `Vercel` · [Try it live](https://job-role-evaluator.vercel.app)<br>
+Paste a job ad and get a one-screen read: what the role really is, must-have and nice-to-have requirements, likely gaps, a salary range and questions to ask the employer. Add your CV to see your own gaps. No sign-up, nothing stored.
+
 **[ai-agent-launch-platform](https://github.com/kirmskhq/ai-agent-launch-platform)** · `Python` `LangGraph` `FastAPI` `MCP`<br>
 A platform for launching AI agents in a company under strict goals, limits and evals. Each agent starts from a process with a known cost, must pass an exam on real past cases before going live, and then runs under staff review with its savings measured. Two example agents (payment reconciliation, refunds) passed their exams with zero wrong answers.
 
